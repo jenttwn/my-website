@@ -1,0 +1,339 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>My Projects - Tawan.s</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<script src="https://cdn.tailwindcss.com"></script>
+		<style>
+			/* ตั้งค่าให้เลื่อนหน้าจอมาแล้วพอดีกับแถบเมนูด้านบน */
+			html { scroll-padding-top: 100px; }
+		</style>
+	</head>
+	<body class="no-sidebar is-preload">
+		<div id="page-wrapper">
+
+			<section id="header">
+					<nav class="fixed w-full z-[100] top-0 left-0 bg-[#121212]/95 backdrop-blur-md border-b border-gray-800 shadow-lg">
+						<div class="w-full px-6 sm:px-10 lg:px-16">
+							<div class="flex items-center justify-between h-20">
+								
+								<div class="flex-shrink-0">
+									<a href="index.html" class="flex items-center gap-3 group" style="text-decoration: none;">
+										<div class="w-10 h-10 bg-[#1e1e1e] rounded-lg flex items-center justify-center border border-gray-700 group-hover:border-[#ff6600] transition-colors shadow-lg">
+											<i class="icon solid fa-terminal text-[#00b3ff]"></i>
+										</div>
+										<span class="text-white font-bold text-xl tracking-wider group-hover:text-[#ff6600] transition-colors">my name is tawan</span>
+									</a>
+								</div>
+								
+								<div class="hidden md:block">
+									<div class="ml-10 flex items-center space-x-8">
+										<a href="index.html" class="text-gray-400 hover:!text-white hover:[text-shadow:0_0_10px_#fff,0_0_20px_#00b3ff] font-bold text-sm uppercase tracking-wider transition-all duration-300" style="text-decoration: none;">Home</a>
+										<a href="project.html" class="text-[#00b3ff] [text-shadow:0_0_10px_#00b3ff] font-bold text-sm uppercase tracking-wider transition-all duration-300" style="text-decoration: none;">Projects</a>
+										<a href="activity.html" class="text-gray-400 hover:!text-white hover:[text-shadow:0_0_10px_#fff,0_0_20px_#00b3ff] font-bold text-sm uppercase tracking-wider transition-all duration-300" style="text-decoration: none;">Activities</a>
+										<a href="aboutme.html" class="text-gray-400 hover:!text-white hover:[text-shadow:0_0_10px_#fff,0_0_20px_#00b3ff] font-bold text-sm uppercase tracking-wider transition-all duration-300" style="text-decoration: none;">About Me</a>
+										<a href="contact.html" class="text-gray-400 hover:!text-white hover:[text-shadow:0_0_10px_#fff,0_0_20px_#00b3ff] font-bold text-sm uppercase tracking-wider transition-all duration-300" style="text-decoration: none;">Contact</a>
+									</div>
+								</div>
+
+								<div class="md:hidden flex items-center">
+									<button id="mobile-menu-btn" type="button" class="text-gray-400 hover:text-[#00b3ff] focus:outline-none transition-colors p-2">
+										<i class="icon solid fa-bars text-2xl"></i>
+									</button>
+								</div>
+
+							</div>
+						</div>
+
+						<div id="mobile-menu" class="hidden md:hidden bg-[#111111] border-b border-gray-800 absolute w-full left-0 top-20 shadow-2xl">
+							<div class="px-6 pt-4 pb-6 space-y-4 shadow-inner">
+								<a href="index.html" class="block text-gray-400 hover:text-[#00b3ff] font-bold text-base uppercase tracking-wider transition-colors" style="text-decoration: none;">Home</a>
+								<a href="project.html" class="block text-[#00b3ff] font-bold text-base uppercase tracking-wider" style="text-decoration: none;">Projects</a>
+								<a href="activity.html" class="block text-gray-400 hover:text-[#00b3ff] font-bold text-base uppercase tracking-wider transition-colors" style="text-decoration: none;">Activities</a>
+								<a href="aboutme.html" class="block text-gray-400 hover:text-[#00b3ff] font-bold text-base uppercase tracking-wider transition-colors" style="text-decoration: none;">About Me</a>
+								<a href="contact.html" class="block text-gray-400 hover:text-[#00b3ff] font-bold text-base uppercase tracking-wider transition-colors" style="text-decoration: none;">Contact</a>
+							</div>
+						</div>
+					</nav>
+				</section>
+
+			<section id="main" class="!pt-32 !pb-15">
+					<div class="container">
+						<header class="text-center mb-16 border-b-2 border-gray-800 pb-8">
+							<h2 class="text-4xl font-serif font-bold text-white mb-4 uppercase tracking-widest [text-shadow:0_0_15px_rgba(0, 183, 255, 0.5)]">MY Projects</h2>
+							<p class="text-gray-400 text-lg italic">A showcase of my university projects and real-world systems built through cooperative education.</p>
+						</header>
+
+						<div id="project-container">
+							
+							<article id="apics" class="bg-[#111] border border-gray-800 p-8 rounded-2xl shadow-xl mb-12">
+								<header class="mb-6 border-b border-gray-800 pb-4">
+									<h2 class="text-3xl font-bold text-white [text-shadow:0_0_10px_rgba(0, 183, 255, 0.5)]">APICS Systems</h2>
+								</header>
+								<p class="text-gray-400 leading-relaxed mb-8">Developed an automated data collection and labeling system (Python/React/PLC) that synchronizes with production lines to capture, classify, and export high-quality ground-truth image datasets for future AI training.</p>
+								
+								<h3 class="text-white text-xl mb-4 flex items-center gap-2"><i class="icon solid fa-images text-[#00b3ff]"></i> Project Gallery</h3>
+								<div class="grid grid-cols-1 gap-4">
+									
+									<div class="md:hidden flex items-center justify-end w-full mb-3 pr-2 animate-pulse text-[#ff6600]/70 text-xs font-mono tracking-widest">
+										<span>SWIPE IMAGES</span>
+										<i class="icon solid fa-angle-double-right ml-2"></i>
+									</div>
+	
+									<div class="grid grid-flow-col auto-cols-[80vw] sm:auto-cols-[300px] overflow-x-auto snap-x snap-mandatory gap-4 pb-6 md:grid-flow-row md:grid-cols-3 md:pb-0 md:overflow-visible [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+										
+										<div class="snap-center relative overflow-hidden rounded-lg border border-gray-700 cursor-pointer group h-56" onclick="openLightbox('images/pic021.jpg')">
+											<img src="images/pic021.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Project Image">
+											<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+												<i class="icon solid fa-search-plus text-[#ff6600] text-3xl drop-shadow-[0_0_10px_rgba(255, 102, 0, 0.5)]"></i>
+											</div>
+										</div>
+	
+										<div class="snap-center relative overflow-hidden rounded-lg border border-gray-700 cursor-pointer group h-56" onclick="openLightbox('images/pic02.jpg')">
+											<img src="images/pic02.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Project Image">
+											<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+												<i class="icon solid fa-search-plus text-[#ff6600] text-3xl drop-shadow-[0_0_10px_rgba(255, 102, 0, 0.5)]"></i>
+											</div>
+										</div>
+
+										<div class="snap-center relative overflow-hidden rounded-lg border border-gray-700 cursor-pointer group h-56" onclick="openLightbox('images/pic022.jpg')">
+											<img src="images/pic022.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Project Image">
+											<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+												<i class="icon solid fa-search-plus text-[#ff6600] text-3xl drop-shadow-[0_0_10px_rgba(255, 102, 0, 0.5)]"></i>
+											</div>
+										</div>
+
+									</div>
+								</div>
+							</article>
+
+							<article id="iot-weather" class="bg-[#111] border border-gray-800 p-8 rounded-2xl shadow-xl mb-12">
+								<header class="mb-6 border-b border-gray-800 pb-4">
+									<h2 class="text-3xl font-bold text-white [text-shadow:0_0_10px_rgba(0, 183, 255, 0.5)]">IoT Weather Monitoring System</h2>
+								</header>
+								<p class="text-gray-400 leading-relaxed mb-8">Built a real-time smart home weather system using Arduino Uno R3 and Odroid C4. It tracks temperature, humidity, and rain, visualizes data on ThingSpeak, and uses Blynk to send mobile alerts and retrieve data.</p>
+								
+								<h3 class="text-white text-xl mb-4 flex items-center gap-2"><i class="icon solid fa-images text-[#00b3ff]"></i> Project Gallery</h3>
+								<div class="grid grid-cols-1 gap-4">
+									<div class="md:hidden flex items-center justify-end w-full mb-3 pr-2 animate-pulse text-[#ff6600]/70 text-xs font-mono tracking-widest">
+										<span>SWIPE IMAGES</span>
+										<i class="icon solid fa-angle-double-right ml-2"></i>
+									</div>
+	
+									<div class="grid grid-flow-col auto-cols-[80vw] sm:auto-cols-[300px] overflow-x-auto snap-x snap-mandatory gap-4 pb-6 md:grid-flow-row md:grid-cols-3 md:pb-0 md:overflow-visible [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+										
+										<div class="snap-center relative overflow-hidden rounded-lg border border-gray-700 cursor-pointer group h-56" onclick="openLightbox('images/pic03.jpg')">
+											<img src="images/pic03.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Project Image">
+											<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+												<i class="icon solid fa-search-plus text-[#ff6600] text-3xl drop-shadow-[0_0_10px_rgba(255, 102, 0, 0.5)]"></i>
+											</div>
+										</div>
+	
+										<div class="snap-center relative overflow-hidden rounded-lg border border-gray-700 cursor-pointer group h-56" onclick="openLightbox('images/pic031.jpg')">
+											<img src="images/pic031.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Project Image">
+											<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+												<i class="icon solid fa-search-plus text-[#ff6600] text-3xl drop-shadow-[0_0_10px_rgba(255, 102, 0, 0.5)]"></i>
+											</div>
+										</div>
+
+										<div class="snap-center relative overflow-hidden rounded-lg border border-gray-700 cursor-pointer group h-56" onclick="openLightbox('images/pic032.jpg')">
+											<img src="images/pic032.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Project Image">
+											<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+												<i class="icon solid fa-search-plus text-[#ff6600] text-3xl drop-shadow-[0_0_10px_rgba(255, 102, 0, 0.5)]"></i>
+											</div>
+										</div>
+
+									</div>
+								</div>
+							</article>
+
+							<article id="ai-chatbot" class="bg-[#111] border border-gray-800 p-8 rounded-2xl shadow-xl mb-12">
+								<header class="mb-6 border-b border-gray-800 pb-4">
+									<h2 class="text-3xl font-bold text-white [text-shadow:0_0_10px_rgba(0, 183, 255, 0.5)]">AI Tablet Recommendation Chatbot</h2>
+								</header>
+								<p class="text-gray-400 leading-relaxed mb-8">Developed a LINE chatbot using Flask and Neo4j to provide tablet recommendations based on scraped data from Advice.co.th. Integrated a 7-step screening logic with a fallback system for closest-match suggestions.</p>
+								
+								<h3 class="text-white text-xl mb-4 flex items-center gap-2"><i class="icon solid fa-images text-[#00b3ff]"></i> Project Gallery</h3>
+								<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+									<div class="relative overflow-hidden rounded-lg border border-gray-700 cursor-pointer group h-56" onclick="openLightbox('images/pic06.jpg')">
+										<img src="images/pic06.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="AI Chatbot 1">
+										<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+											<i class="icon solid fa-search-plus text-[#ff6600] text-3xl drop-shadow-[0_0_10px_rgba(255, 102, 0, 0.5)]"></i>
+										</div>
+									</div>
+								</div>
+							</article>
+
+							<article id="student-activity" class="bg-[#111] border border-gray-800 p-8 rounded-2xl shadow-xl mb-12">
+								<header class="mb-6 border-b border-gray-800 pb-4">
+									<h2 class="text-3xl font-bold text-white [text-shadow:0_0_10px_rgba(0, 183, 255, 0.5)]">Student activity Registration Web App</h2>
+								</header>
+								<p class="text-gray-400 leading-relaxed mb-8">Developed a web app for students to view activities, register, and check participation status. Admins can manage activities, view participant lists, and edit event details. The system uses an RDBMS for data management.</p>
+								
+								<h3 class="text-white text-xl mb-4 flex items-center gap-2"><i class="icon solid fa-images text-[#00b3ff]"></i> Project Gallery</h3>
+								<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+									<div class="relative overflow-hidden rounded-lg border border-gray-700 cursor-pointer group h-56" onclick="openLightbox('images/pic04.jpg')">
+										<img src="images/pic04.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Student activity 1">
+										<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+											<i class="icon solid fa-search-plus text-[#ff6600] text-3xl drop-shadow-[0_0_10px_rgba(255, 102, 0, 0.5)]"></i>
+										</div>
+									</div>
+								</div>
+							</article>
+
+							<article id="smart-home" class="bg-[#111] border border-gray-800 p-8 rounded-2xl shadow-xl mb-12">
+								<header class="mb-6 border-b border-gray-800 pb-4">
+									<h2 class="text-3xl font-bold text-white [text-shadow:0_0_10px_rgba(0, 183, 255, 0.5)]">Smart Home Security IoT System</h2>
+								</header>
+								<p class="text-gray-400 leading-relaxed mb-8">Developed an IoT Smart Home Security (SHS) system using Node-RED and Google Assistant, featuring RFID and Face Recognition access. Integrated LINE Notify for real-time sensor alerts and deployed a secure remote dashboard via Cloudflare.</p>
+								
+								<h3 class="text-white text-xl mb-4 flex items-center gap-2"><i class="icon solid fa-images text-[#00b3ff]"></i> Project Gallery</h3>
+								<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+									<div class="relative overflow-hidden rounded-lg border border-gray-700 cursor-pointer group h-56" onclick="openLightbox('images/pic05.jpg')">
+										<img src="images/pic05.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Smart Home 1">
+										<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+											<i class="icon solid fa-search-plus text-[#ff6600] text-3xl drop-shadow-[0_0_10px_rgba(255, 102, 0, 0.5)]"></i>
+										</div>
+									</div>
+								</div>
+							</article>
+
+							<article id="check-sheet" class="bg-[#111] border border-gray-800 p-8 rounded-2xl shadow-xl mb-12">
+								<header class="mb-6 border-b border-gray-800 pb-4">
+									<h2 class="text-3xl font-bold text-white [text-shadow:0_0_10px_rgba(0, 183, 255, 0.5)]">Equipment Condition Check Sheet</h2>
+								</header>
+								<p class="text-gray-400 leading-relaxed mb-8">Developed a paperless Equipment Condition Check Sheet web app using Google Apps Script, HTML/CSS, and JavaScript. Integrated Kintone REST API for secure authentication and utilized Google Sheets as a real-time database.</p>
+								
+								<h3 class="text-white text-xl mb-4 flex items-center gap-2"><i class="icon solid fa-images text-[#00b3ff]"></i> Project Gallery</h3>
+								<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+									<div class="relative overflow-hidden rounded-lg border border-gray-700 cursor-pointer group h-56" onclick="openLightbox('images/pic07.jpg')">
+										<img src="images/pic07.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Check Sheet 1">
+										<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-sm">
+											<i class="icon solid fa-search-plus text-[#ff6600] text-3xl drop-shadow-[0_0_10px_rgba(255, 102, 0, 0.5)]"></i>
+										</div>
+									</div>
+								</div>
+							</article>
+
+						</div>
+					</div>
+				</section>
+
+			<section id="footer" class="bg-[#0a0a0a] border-t border-gray-800 py-12 relative z-10">
+					<div class="container mx-auto px-6 lg:px-16">
+						<div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-gray-400">
+							
+							<div>
+								<h3 class="text-white text-xl font-bold mb-4 flex items-center gap-2">
+									<i class="icon solid fa-terminal text-[#ff6600] text-sm"></i> Tawan Sukapat
+								</h3>
+								<p class="text-sm leading-relaxed">
+									A Computer Engineering student passionate about Web Development, Network Architecture, and IoT Systems. Always eager to learn, automate processes, and build practical solutions.
+								</p>
+							</div>
+
+							<div>
+								<h3 class="text-white text-lg font-bold mb-4">Quick Links</h3>
+								<ul class="space-y-3 text-sm">
+									<li><a href="index.html" class="hover:text-[#00b3ff] transition-colors flex items-center gap-2" style="text-decoration: none;"><i class="icon solid fa-angle-right text-xs"></i> Home</a></li>
+									<li><a href="project.html" class="hover:text-[#00b3ff] transition-colors flex items-center gap-2" style="text-decoration: none;"><i class="icon solid fa-angle-right text-xs"></i> Projects</a></li>
+									<li><a href="activity.html" class="hover:text-[#00b3ff] transition-colors flex items-center gap-2" style="text-decoration: none;"><i class="icon solid fa-angle-right text-xs"></i> Activities</a></li>
+									<li><a href="aboutme.html" class="hover:text-[#00b3ff] transition-colors flex items-center gap-2" style="text-decoration: none;"><i class="icon solid fa-angle-right text-xs"></i> About Me</a></li>
+								</ul>
+							</div>
+
+							<div>
+								<h3 class="text-white text-lg font-bold mb-4">Connect</h3>
+								<p class="text-sm mb-5">Feel free to reach out for collaborations or opportunities.</p>
+								
+								<div class="flex space-x-3 mb-6">
+									<a href="https://github.com/jenttwn" target="_blank" class="w-10 h-10 rounded-lg bg-[#1e1e1e] border border-gray-700 flex items-center justify-center hover:bg-[#00b3ff] hover:text-black hover:border-[#00b3ff] transition-all shadow-lg hover:shadow-[0_0_15px_rgba(0, 183, 255, 0.5)] text-white" style="text-decoration: none;" title="GitHub">
+										<i class="icon brands fa-github text-lg"></i>
+									</a>
+									<a href="http://www.linkedin.com/in/jenttwn" target="_blank" class="w-10 h-10 rounded-lg bg-[#1e1e1e] border border-gray-700 flex items-center justify-center hover:bg-[#00b3ff] hover:text-black hover:border-[#00b3ff] transition-all shadow-lg hover:shadow-[0_0_15px_rgba(0, 183, 255, 0.5)] text-white" style="text-decoration: none;" title="LinkedIn">
+										<i class="icon brands fa-linkedin-in text-lg"></i>
+									</a>
+									<a href="https://www.facebook.com/tawan.sukapat" target="_blank" class="w-10 h-10 rounded-lg bg-[#1e1e1e] border border-gray-700 flex items-center justify-center hover:bg-[#00b3ff] hover:text-black hover:border-[#00b3ff] transition-all shadow-lg hover:shadow-[0_0_15px_rgba(0, 183, 255, 0.5)] text-white" style="text-decoration: none;" title="Facebook">
+										<i class="icon brands fa-facebook-f text-lg"></i>
+									</a>
+								</div>
+
+								<ul class="space-y-3 text-sm">
+									<li>
+										<a href="mailto:jenttwn0909@gmail.com" class="hover:text-[#00b3ff] transition-colors flex items-center gap-3" style="text-decoration: none;">
+											<div class="w-6 text-center"><i class="icon solid fa-envelope text-[#00b3ff]"></i></div> jenttwn0909@gmail.com
+										</a>
+									</li>
+									<li>
+										<a href="tel:+66937738077" class="hover:text-[#00b3ff] transition-colors flex items-center gap-3" style="text-decoration: none;">
+											<div class="w-6 text-center"><i class="icon solid fa-phone-alt text-[#00b3ff]"></i></div> (+66) 93-773-8077
+										</a>
+									</li>
+									<li class="flex items-center gap-3 text-gray-400">
+										<div class="w-6 text-center"><i class="icon brands fa-line text-[#00b3ff] text-[1.1rem]"></i></div> ID Line: answeethome
+									</li>
+								</ul>
+							</div>
+
+						</div>
+
+						<div class="mt-12 pt-8 border-t border-gray-800 text-center text-sm text-gray-500 flex flex-col md:flex-row justify-between items-center">
+							<p>&copy; 2026 Tawan Sukapat. All rights reserved.</p>
+							<p class="mt-2 md:mt-0">Designed with <i class="icon solid fa-terminal text-[#ff6600]"></i> and Code.</p>
+						</div>
+					</div>
+				</section>
+		</div>
+
+		<div id="lightbox" class="fixed inset-0 z-[200] hidden bg-black/95 backdrop-blur-md flex items-center justify-center p-4 md:p-8 transition-opacity duration-300 opacity-0" onclick="closeLightbox()">
+			<span class="absolute top-4 right-6 md:top-8 md:right-10 text-gray-400 hover:text-[#00b3ff] text-5xl cursor-pointer transition-colors z-10">&times;</span>
+			
+			<img id="lightbox-img" class="w-full h-full max-w-[95vw] max-h-[90vh] object-contain drop-shadow-[0_0_25px_rgba(0, 183, 255, 0.5)] transform scale-95 transition-transform duration-300" src="" alt="Enlarged view">
+		</div>
+
+			<script>
+				document.addEventListener("DOMContentLoaded", function() {
+					const btn = document.getElementById('mobile-menu-btn');
+					const menu = document.getElementById('mobile-menu');
+
+					if(btn && menu) {
+						btn.addEventListener('click', () => {
+							// สลับคลาส hidden เพื่อโชว์/ซ่อน เมนู
+							menu.classList.toggle('hidden');
+						});
+					}
+				});
+				</script>
+				<script>
+					// ฟังก์ชันควบคุมการซูมภาพ (Lightbox)
+				function openLightbox(src) {
+					const lightbox = document.getElementById('lightbox');
+					const img = document.getElementById('lightbox-img');
+					img.src = src; // ส่ง URL รูปเข้ามาที่กล่อง
+					lightbox.classList.remove('hidden');
+					
+					// หน่วงเวลานิดนึงเพื่อให้ CSS ทรานซิชันทำงานสมูท
+					setTimeout(() => {
+						lightbox.classList.remove('opacity-0');
+						img.classList.remove('scale-95');
+						img.classList.add('scale-100');
+					}, 10);
+				}
+
+				function closeLightbox() {
+					const lightbox = document.getElementById('lightbox');
+					const img = document.getElementById('lightbox-img');
+					lightbox.classList.add('opacity-0');
+					img.classList.remove('scale-100');
+					img.classList.add('scale-95');
+					
+					// รอให้จางหายไปก่อนค่อยซ่อนกล่อง
+					setTimeout(() => {
+						lightbox.classList.add('hidden');
+					}, 300);
+				}
+			</script>
+	</body>
+</html>
